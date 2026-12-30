@@ -1,0 +1,27 @@
+{
+  "name": "parametric-spinning-gear-keychain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test.mjs",
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "manifold-3d": "3.5.4",
+    "three": "0.187.0",
+    "fflate": "0.8.3",
+    "opentype.js": "2.0.0"
+  },
+  "devDependencies": {
+    "electron": "45.3.0"
+  },
+  "description": "Parametric spinning gear name keychains with Classic/Chunky gears, Wide/Compact bases, fast previews, STL and color 3MF.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/music-dj/parametric-spinning-gear-keychain.git"
+  }
+}

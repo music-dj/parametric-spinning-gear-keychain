@@ -1,0 +1,6 @@
+{
+  "ok": true,
+  "measuredTeeth": 10,
+  "outlineOverlap": 0.9999895420289912,
+  "scope": "Outer tooth contour only; the working snap-fit mechanism remains based on the supplied original SCAD."
+}

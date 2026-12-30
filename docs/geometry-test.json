@@ -1,0 +1,220 @@
+{
+  "ok": true,
+  "fontFamilies": 6,
+  "fontStyles": 3,
+  "meshCollisionFree": true,
+  "cases": [
+    {
+      "input": {},
+      "fastMs": 90.53890000000001,
+      "parts": 7,
+      "dimensions": [
+        84.08453699946404,
+        55.084536999464035,
+        6.75
+      ],
+      "closed": true,
+      "blindRoof": true,
+      "colors": [
+        "#FFFFFF",
+        "#FFD700",
+        "#000080"
+      ]
+    },
+    {
+      "input": {
+        "view_mode": "assembled",
+        "spin_angle": 25
+      },
+      "fastMs": 29.190300000000093,
+      "parts": 7,
+      "dimensions": [
+        74.10000000149012,
+        27.400000005960464,
+        9.45
+      ],
+      "closed": true,
+      "blindRoof": true,
+      "colors": [
+        "#FFFFFF",
+        "#FFD700",
+        "#000080"
+      ]
+    },
+    {
+      "input": {
+        "gear_style": "chunky",
+        "gear_teeth": 10,
+        "gear_module": 1.4,
+        "gear_thickness": 7.4,
+        "letter_depth": 0.6,
+        "letter_size": 7,
+        "font_choice": "DejaVu Serif",
+        "name_text": "NAME"
+      },
+      "fastMs": 60.10519999999997,
+      "parts": 9,
+      "dimensions": [
+        92.06879312848983,
+        46.72145795242722,
+        9.15
+      ],
+      "closed": true,
+      "blindRoof": true,
+      "colors": [
+        "#FFFFFF",
+        "#FFD700",
+        "#000080"
+      ]
+    },
+    {
+      "input": {
+        "gear_style": "chunky",
+        "gear_teeth": 10,
+        "gear_module": 1.4,
+        "gear_thickness": 7.4,
+        "letter_depth": 0.6,
+        "letter_size": 7,
+        "font_choice": "DejaVu Serif",
+        "view_mode": "assembled",
+        "spin_angle": 17
+      },
+      "fastMs": 27.75969999999984,
+      "parts": 7,
+      "dimensions": [
+        61.899999998509884,
+        23.200000002980232,
+        11.25
+      ],
+      "closed": true,
+      "blindRoof": true,
+      "colors": [
+        "#FFFFFF",
+        "#FFD700",
+        "#000080"
+      ]
+    },
+    {
+      "input": {
+        "base_style": "compact",
+        "compact_base_width": 15.5,
+        "base_thickness": 2.8,
+        "loop_inner_dia": 5.2,
+        "export_layer": "layer1_base"
+      },
+      "fastMs": 19.60480000000007,
+      "parts": 1,
+      "dimensions": [
+        62.075,
+        15.5,
+        6.949999999999999
+      ],
+      "closed": true,
+      "blindRoof": true,
+      "colors": [
+        "#FFFFFF"
+      ]
+    },
+    {
+      "input": {
+        "gear_style": "chunky",
+        "gear_teeth": 10,
+        "gear_module": 1.4,
+        "gear_thickness": 7.4,
+        "letter_depth": 0.6,
+        "letter_size": 7,
+        "font_choice": "DejaVu Serif",
+        "base_style": "compact",
+        "compact_base_width": 15.5,
+        "base_thickness": 2.8,
+        "loop_inner_dia": 5.2,
+        "view_mode": "assembled"
+      },
+      "fastMs": 30.159500000000207,
+      "parts": 7,
+      "dimensions": [
+        54.646457952260974,
+        16.642915901874215,
+        11.45
+      ],
+      "closed": true,
+      "blindRoof": true,
+      "colors": [
+        "#FFFFFF",
+        "#FFD700",
+        "#000080"
+      ]
+    },
+    {
+      "input": {
+        "export_layer": "layer1_base"
+      },
+      "fastMs": 15.240400000000136,
+      "parts": 1,
+      "dimensions": [
+        74.10000000149012,
+        27.400000005960464,
+        6.75
+      ],
+      "closed": true,
+      "blindRoof": true,
+      "colors": [
+        "#FFFFFF"
+      ]
+    },
+    {
+      "input": {
+        "export_layer": "layer2_gears"
+      },
+      "fastMs": 7.328099999999722,
+      "parts": 3,
+      "dimensions": [
+        70.7690739929676,
+        20.769073992967606,
+        5
+      ],
+      "closed": true,
+      "blindRoof": true,
+      "colors": [
+        "#FFD700"
+      ]
+    },
+    {
+      "input": {
+        "export_layer": "layer3_letters"
+      },
+      "fastMs": 8.359899999999925,
+      "parts": 3,
+      "dimensions": [
+        58.07551683,
+        8.880482450000002,
+        1.2000000000000002
+      ],
+      "closed": true,
+      "blindRoof": true,
+      "colors": [
+        "#000080"
+      ]
+    },
+    {
+      "input": {
+        "name_text": "A B",
+        "font_choice": "Fredoka"
+      },
+      "fastMs": 34.2177999999999,
+      "parts": 6,
+      "dimensions": [
+        84.08453699946404,
+        55.084536999464035,
+        6.75
+      ],
+      "closed": true,
+      "blindRoof": true,
+      "colors": [
+        "#FFFFFF",
+        "#FFD700",
+        "#000080"
+      ]
+    }
+  ]
+}

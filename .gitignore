@@ -1,0 +1,9 @@
+node_modules/
+work/
+graphify-out/
+dist/
+.env
+.env.*
+*.log
+reference.scad
+*.tmp
